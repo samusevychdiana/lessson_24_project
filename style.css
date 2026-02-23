@@ -1,0 +1,21 @@
+:root {
+    --primary-text: font-family: "Playfair Display", serif;
+    --secondary-text: font-family: "Ubuntu", sans-serif;
+    --text-color: #7D7D7D;
+    --primary-color: #03A9F4;
+}
+
+.menu {
+    font-family: var(--primary-text);
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 100%;
+    color: var(--text-color);
+}
+
+.life {
+    color: var(--primary-color);
+}
+
+
+
