@@ -3,6 +3,7 @@
     --secondary-text: font-family: "Ubuntu", sans-serif;
     --text-color: #7D7D7D;
     --primary-color: #03A9F4;
+    --gray-color: #B4AD9E;
 }
 
 .menu {
@@ -15,6 +16,59 @@
 
 .life {
     color: var(--primary-color);
+}
+
+ul {
+    list-style: none;
+}
+
+article {
+    margin-bottom: 130px;
+}
+
+img {
+    width: 420px;
+    height: 280px;
+    top: 182px;
+}
+
+h5 {
+    font-family: var(--secondary-text);
+    font-weight: 300;
+    font-size: 14px;
+    line-height: 100%;
+    color: var(--gray-color);
+}
+
+h2 {
+    font-family: var(--primary-text);
+    font-weight: 400;
+    font-size: 30px;
+    line-height: 100%;
+    color: var(--text-color);
+}
+
+p {
+    max-width: 420px;
+    font-family: var(--primary-text);
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 100%;
+    color: var(--text-color);
+}
+
+.btn {
+    display: inline-block;
+    padding: 20px 48px;
+    border: 1px solid var(--text-color);
+    background: transparent;
+    color: var(--text-color);
+    font-family: var(--primary-text);
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 100%;
+    cursor: pointer;
+    text-align: center;
 }
 
 
